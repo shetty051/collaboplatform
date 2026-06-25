@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card {
+    @apply bg-wine-900 border border-cream-200/10 rounded-card p-6 shadow-dark-card transition-all duration-300 hover:shadow-card-md hover:border-cream-200/20;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-2.5 bg-amber-glow text-obsidian-900 font-body font-semibold rounded-lg hover:bg-opacity-90 active:scale-95 transition-all duration-200;
+  }
+  
+  .eyebrow-label {
+    @apply text-xs uppercase tracking-wider font-body font-bold opacity-80;
+  }
+}
